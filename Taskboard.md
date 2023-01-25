@@ -21,6 +21,11 @@ We should review progress and status and update this public Taskboard with that 
   * if you leave early or have additional status to provide, feel free to do that from home or the next day
 
 
+***
+
+If you want to review the Github documentation and know more about how to use Github Projects, tasks, and issues - there is a trove of documentation you can dig into here:
+* [Github Projects: Planning and tracking with Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects)
+
 <BR>
 
 ***
@@ -46,7 +51,8 @@ As you review the Taskboard, FRC830 Team members should feel free to fill-in sta
 
 ***
 
-## Participating and using the Project Taskboard
+## Participating and Using the Project Taskboard
+
 To add and edit tasks you need a Github username/ID and need to be invited to the FRC830 Github organization by @Alan Stahl 
   * most of the software team is already on Github and part of the organization
 
@@ -66,7 +72,49 @@ If you think you have a Github ID, try to login and confirm you can access it
     * if your Github ID is associated with your old AAPS student-name email address, you can still receive forwarded email using that old address
 
 
+### Basic How-to use the Taskboard
 
+Github Projects is built upon the Github Issues tracking system and provides everything you can do with Issues and adds some project management features that promote _agile development_.
+
+
+#### Kanban view:
+The Taskboard displays a number of _views_ as a horizontal row of tabs, showing columns or spreadsheet/tables
+* the 1st tab is the _agile_ **Kanban** view
+  * this **Kanban** view shows a series of vertical columns that are _"swimlanes"_ or _"parallel tracks"_ representing work in-progress
+* each of the _tasks_ in the columns is displayed as a `card` showing a one-line description of the work or activity
+  * each of the `task cards` has a clickable link that expands the card in a larger edit page where more details can be added or edited
+    * each `task card` can have a detailed description that explains work to be done and supports _MarkDown_ bullet, checkbox, and numeric lists
+    * each `task card` also can be updated with comments, documents, & images/videos/files/etc or links to these artifacts 
+    * each `task card` can have `assignees`, `labels`, `milestones`, iterations by start/work `week`, `status` column/track, and custom fields
+    * each `task card` can reference source code blocks, commits or merge/pull requests, other tasks/issues, or external urls
+
+#### Creating Task Cards
+New `task cards` can be created by:
+* clicking the [`➕ Add Item`] link at the bottom of each column
+* or clicking in a column and pressing the keyboard sequence [`Ctrl`]-[`spacebar`] on your keyboard
+
+this allows you to type a one-line task description for the new `task card`, or typing the `#` symbol for a pop-up to search for an existing `issue` in a Github `repo`
+* but this `task card` is just a _Draft_ - it can be moved around, but is not track-able until it is converted to an `issue`
+
+A _Draft_ task can be converted to a track-able `issue` by clicking the `...` icon in the `task card` or drilling into the `task card` and clicking `Convert to issue`
+
+If you want to review the Github documentation and know more about how to use Github Projects, tasks, and issues - there is a trove of documentation you can dig into here:
+* [Github Projects: Planning and tracking with Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects)
+
+
+### Video Tutorials about using Github Projects
+
+There are a multitude of videos about how to effectively use Github Projects - these are a few I find useful:
+
+This is the YouTube video I showed during the SUnday Jan 22 2023 meeting:
+* [YouTube: Organise your GitHub projects with these SUPER project boards](https://youtube.com/watch?v=C0RTISXqyAk&si=EnSIkaIECMiOmarE) - ~8.5 mins
+  * I find this presenter a little frenetic, but he covers a lot in a short time - I suggest watching at 1.5x or 2x/double-speed and then going back to view specific actions he demonstrates
+
+* [YouTube: Github - Plan and track projects closer to your code ](https://youtube.com/watch?v=SI1ra-XHWHM&si=EnSIkaIECMiOmarE) - ([#DemoDays](https://www.youtube.com/hashtag/demodays)) - 38+ mins
+  * this video is presented by one of the Github Projects developers and goes into much more depth on the project management features of Github Projects
+
+
+  
 <BR>
 
 ***
