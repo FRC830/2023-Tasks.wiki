@@ -1,7 +1,6 @@
 | Team #/Robot Name      | Link        | Key Features  |
 | ------------- |:-------------:| -----:|
-| Unknown    | [Ri3D](https://youtube.com/watch?v=dacQh3KgPXY&si=EnSIkalECMiOmarE) | *SwerveDrive Chassis
-⋅⋅* test |
+| Unknown    | [Ri3D](https://youtube.com/watch?v=dacQh3KgPXY&si=EnSIkalECMiOmarE) | SwerveDrive Chassis,                           121211221 |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
 
