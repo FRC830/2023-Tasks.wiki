@@ -9,3 +9,5 @@ https://www.youtube.com/watch?v=def5QH7UUIU 118; Everybot
 https://youtu.be/A2-RsG708g4 4481; cone weed whacker
 
 https://youtube.com/watch?v=dacQh3KgPXY&si=EnSIkalECMiOmarE - Ri3D; Arm w/ Object Manipulator
+
+https://youtube.com/watch?v=dacQh3KgPXY&si=EnSIkalECMiOmarE Scoring demonstration
