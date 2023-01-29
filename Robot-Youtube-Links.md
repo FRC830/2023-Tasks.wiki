@@ -1,6 +1,6 @@
-| Team #/Robot Name      | Link        | Key Features  |
-| ------------- |:-------------:| -----:|
-| Unknown    | [Ri3D](https://youtube.com/watch?v=dacQh3KgPXY&si=EnSIkalECMiOmarE) | SwerveDrive Chassis,                           121211221 |
+| Team #/Robot Name      | Link        | Key Features  | Strengths | Weaknesses |
+| ---------------------- |:----------- | ------------ :| --------: | ---------: |
+| Ri3D Robot #1 | [Ri3D](https://youtube.com/watch?v=dacQh3KgPXY&si=EnSIkalECMiOmarE) | SwerveDrive Chassis, Arm-Mounted Elevator, Gripper w/ Wheels to intake, Intake Sensor (Detects when game piece is loaded) | Can intake and deploy from multiple altitudes | Upright cones only from the floor, Slow Intake, Inconsistent intake and deploy when manual, Gripper(intake) isn't tight,  | 
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
 
