@@ -1,5 +1,8 @@
 # How-To use AprilTags
 
+The Umich AprilTag Github site:
+* [Install AprilTag 3 library](https://github.com/AprilRobotics/apriltag)
+
 Initially a bunch of links for RaspberryPi:
 
 ## These are full blog-posts:
