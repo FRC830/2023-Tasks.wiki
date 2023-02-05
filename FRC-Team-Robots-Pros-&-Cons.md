@@ -1,10 +1,11 @@
 # FRC Team Robot Videos
 
-## Open Alliance FRC Week-by-Week Highlights:
+## FIRST Updates Now / Open Alliance - FRC Week-by-Week Highlights:
 
-| Week Num | Youtube Link | Title  | Teams covered |
-| -------- | ----------- | ------------ | -------- | 
-| Week #3 | https://www.youtube.com/watch?v=P1U8nwSDnms | Open Alliance Week 3 Highlights | FRC Charged Up | | 
+| Reviewer <BR> Week Num/Date | Youtube Link | Title  | Teams covered |
+| ------------- | ------------ | ------------ | -------- | 
+| FRC 6328, MA - reviewer <BR> Week #2 / Jan 24, 2023 | https://www.youtube.com/watch?v=_Ol4BvLTjiw | Open Alliance Week 2 Highlights <BR> 2023 Charged Up | FRC 95 - Grasshoppers, VT <BR> FRC 1757 - Wolverines, MA <BR> FRC 2713 - Red Hawk Robotics, MA <BR> FRC 3749 - Team Optix, CA <BR> FRC 3847 - Spectrum, TX <BR> FRC 5987 - Galaxia, Israel <BR> FRC 6328 - Mechanical Advantage, MA <BR> FRC 7407 - Wired Boars, CT |  
+| Week #3 / Jan 31, 2023 | https://www.youtube.com/watch?v=P1U8nwSDnms | Open Alliance Week 3 Highlights <BR> FRC Charged Up | | 
 
 
 <br>
