@@ -7,6 +7,9 @@
 | Week #3 | https://www.youtube.com/watch?v=P1U8nwSDnms | Open Alliance Week 3 Highlights | FRC Charged Up | | 
 
 
+<br>
+<br>
+<br>
 
 
 | Team #/Robot Name      | Link        | Key Features  | Strengths | Weaknesses |
