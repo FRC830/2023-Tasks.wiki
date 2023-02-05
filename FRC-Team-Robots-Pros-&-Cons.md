@@ -1,3 +1,14 @@
+# FRC Team Robot Videos
+
+## Open Alliance FRC Week-by-Week Highlights:
+
+| Week Num | Youtube Link | Title  | Teams covered |
+| -------- | ----------- | ------------ | -------- | 
+| Week #3 | https://www.youtube.com/watch?v=P1U8nwSDnms | Open Alliance Week 3 Highlights | FRC Charged Up | | 
+
+
+
+
 | Team #/Robot Name      | Link        | Key Features  | Strengths | Weaknesses |
 | ---------------------- | ----------- | ------------ | -------- | --------- |
 | Ri3D Robot #1 | [Link](https://youtu.be/dacQh3KgPXY?t=143) | <ul><li>Arm-Mounted Elevator</li><li>Gripper w/ Wheels to intake</li><li>Intake Sensor (Detects when game piece is loaded)</li></ul> | <ul><li>Can intake and release from multiple altitudes</li><li>Accurate when it works</li></ul> | <ul><li>Can only pickup upright cones from the floor</li><li>Slow Intake</li><li>Inconsistent intake and release when manually executed</li><li>Gripper(intake) isn't tight</li></ul> | 
